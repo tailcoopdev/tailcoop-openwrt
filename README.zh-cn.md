@@ -56,6 +56,9 @@ opkg update
 opkg install luci-app-tailcoop luci-i18n-tailcoop-zh-cn
 ```
 
+下载中途被断（到 GitHub 的线路不稳时会出现 `wget: exited with error 4` 或 `unexpected end of file`）：
+重新执行安装命令即可，apk 和 opkg 会从没装完的地方继续；没下载完整的包不会被当成已安装。
+
 ## 使用
 
 - **网页界面**：LuCI 的「服务 → TailCoop」。登录（邮箱验证码、母鸡账号或令牌）、连接、切换出口、

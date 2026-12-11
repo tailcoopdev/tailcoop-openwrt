@@ -60,6 +60,10 @@ opkg update
 opkg install luci-app-tailcoop luci-i18n-tailcoop-zh-cn
 ```
 
+If a download is cut off (an unstable line to GitHub shows `wget: exited with error 4` or
+`unexpected end of file`), run the install command again: apk and opkg continue where they
+stopped. A package that arrived incomplete is not installed.
+
 ## Use
 
 - **Web interface**: LuCI, *Services > TailCoop*. Sign in (email code, account device code or
