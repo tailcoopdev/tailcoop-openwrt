@@ -1,0 +1,39 @@
+Package: luci-app-tailcoop
+Version: 0.1.0-1
+Depends: luci-base, tailcoop, rpcd-mod-file
+Section: luci
+Architecture: all
+Maintainer: TailCoop <noreply@axp.org.uk>
+Description: LuCI app for the TailCoop VPN client
+  Login (email code / account device code / token), connect switch, exit region,
+  usage, activation codes, diagnostics and logs.
+Filename: luci-app-tailcoop_0.1.0-1_all.ipk
+SHA256sum: 6171dd1310127fde1efab97240727fba87e47e536b92da109446d9f936db9844
+Size: 11756
+
+Package: luci-i18n-tailcoop-zh-cn
+Version: 0.1.0-1
+Depends: libc, luci-app-tailcoop
+Section: luci
+Architecture: all
+Maintainer: TailCoop <noreply@axp.org.uk>
+Description: Translation for luci-app-tailcoop - 简体中文 (Simplified Chinese)
+Filename: luci-i18n-tailcoop-zh-cn_0.1.0-1_all.ipk
+SHA256sum: 3de7c88e5ab74098ed3696338b358d698edba878437c3d90399eee9713a6be4f
+Size: 3737
+
+Package: tailcoop
+Version: 0.1.0-1
+Depends: kmod-tun, ip-full, ca-bundle, dnsmasq
+Provides: tailcoop
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 9604
+Maintainer: TailCoop <noreply@axp.org.uk>
+Description: TailCoop VPN client (userspace WireGuard + router integration)
+  Static multi-call binary (tunneld / rpc / cli) on wireguard-go with the wgbind
+  obfuscation layer; split routes keep LAN direct, dnsmasq upstream follows the tunnel,
+  masquerading firewall zone for LAN clients, procd service with unattended reconnect.
+Filename: tailcoop_0.1.0-1_aarch64_cortex-a53.ipk
+SHA256sum: 0c8bfea4c9fd0a7fceec02847a227ae3893f863bcb767760d90fe6647921c4c3
+Size: 4036465
