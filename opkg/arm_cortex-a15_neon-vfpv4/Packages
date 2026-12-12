@@ -3,24 +3,24 @@ Version: 0.1.0-1
 Depends: luci-base, tailcoop, rpcd-mod-file
 Section: luci
 Architecture: all
-Maintainer: TailCoop <noreply@axp.org.uk>
+Maintainer: Junjun Zhang <dev@tailcoop.uk>
 Description: LuCI app for the TailCoop VPN client
   Login (email code / account device code / token), connect switch, exit region,
   usage, activation codes, diagnostics and logs.
 Filename: luci-app-tailcoop_0.1.0-1_all.ipk
-SHA256sum: 6171dd1310127fde1efab97240727fba87e47e536b92da109446d9f936db9844
-Size: 11756
+SHA256sum: 1335e8eab5b87421022b9f6f7b5708e6c682e871a1f8e9b2a1d8145361a53abb
+Size: 11757
 
 Package: luci-i18n-tailcoop-zh-cn
 Version: 0.1.0-1
 Depends: libc, luci-app-tailcoop
 Section: luci
 Architecture: all
-Maintainer: TailCoop <noreply@axp.org.uk>
+Maintainer: Junjun Zhang <dev@tailcoop.uk>
 Description: Translation for luci-app-tailcoop - 简体中文 (Simplified Chinese)
 Filename: luci-i18n-tailcoop-zh-cn_0.1.0-1_all.ipk
-SHA256sum: 3de7c88e5ab74098ed3696338b358d698edba878437c3d90399eee9713a6be4f
-Size: 3737
+SHA256sum: f904e3816c2be7a1d01793a2e7e484785dd2a65d2136af6c74b48eed3369a6e8
+Size: 3736
 
 Package: tailcoop
 Version: 0.1.0-1
@@ -29,11 +29,11 @@ Provides: tailcoop
 Section: net
 Architecture: arm_cortex-a15_neon-vfpv4
 Installed-Size: 10116
-Maintainer: TailCoop <noreply@axp.org.uk>
+Maintainer: Junjun Zhang <dev@tailcoop.uk>
 Description: TailCoop VPN client (userspace WireGuard + router integration)
   Static multi-call binary (tunneld / rpc / cli) on wireguard-go with the wgbind
   obfuscation layer; split routes keep LAN direct, dnsmasq upstream follows the tunnel,
   masquerading firewall zone for LAN clients, procd service with unattended reconnect.
 Filename: tailcoop_0.1.0-1_arm_cortex-a15_neon-vfpv4.ipk
-SHA256sum: 4727345745df5f7b72a629f235410772f6fdfc6bdacb92488cec4baa6454eadc
-Size: 4277777
+SHA256sum: 7c533eb6940bc4d468bb7995530d39ca480fad741c2cf9d46ee92527e6e4a109
+Size: 4276631

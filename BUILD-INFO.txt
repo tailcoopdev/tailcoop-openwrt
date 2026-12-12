@@ -1,9 +1,9 @@
 TailCoop OpenWrt packages 0.1.0-1
-built: 2026-12-11T17:30:03Z
+built: 2026-12-12T11:53:30Z
 client binary sha256 (the package for an architecture carries exactly this file):
-  tailcoop-amd64                   a8c3310df9520729eb06ed4876da25df0dd68b782900b8b4b115c1d757567a2b
-  tailcoop-arm64                   4d45cbceb7f370f3eefe64610bf469e87eea83e945e5faf9c7beead7e9f78bd2
-  tailcoop-arm                     cba8f70b3ab1036b3bfc8633f308cab3f843737fdd99f8d82dff0c5ff55146a8
-  tailcoop-mipsle                  91680ae107483505496ce7c46027a0ab39b4b3e8acbc096197f444949b27b481
-  tailcoop-mips                    64cfb27e5d274c4520770a94b56ea94244b197820f616074b7ec85084b2249a2
-  tailcoop-riscv64                 a21f30980aa006b3610c2ff27a5f69011348dec01041f3a4e0ca09362c3c7629
+  tailcoop-amd64                   6646df0b8b49b79b66e995367d6339e26985bd10cc31d559546fcf19e07ffd94
+  tailcoop-arm64                   74cc52fa9dfad9409a61855efc718254887122c01e8c55fead882b6a5aca421d
+  tailcoop-arm                     10f7459fd6f57411d731140e14ed53b5bb35bdc6dddaeac151b39dbee76ad44c
+  tailcoop-mipsle                  cb452e00a1c16c0a1c0bf97683394cbc43fda3bd6ad69dd6e0165cbca86cb860
+  tailcoop-mips                    76fe290e3303b5d99bac69a180cac123a590ecec749bd69a451224d28d0e07c9
+  tailcoop-riscv64                 77a237a6fed042cf77d3801a819cc47a9286b78db9abd24c82415012c9e14e07
