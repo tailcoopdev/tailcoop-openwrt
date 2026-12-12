@@ -87,10 +87,23 @@ apk/<arch>/             带签名的索引（packages.adb）与各架构的包
 opkg/<arch>/            带签名的索引（Packages、Packages.gz、Packages.sig）与包
 SHA256SUMS              密钥、索引、每个包的校验和
 BUILD-INFO.txt          版本、构建时间、各架构客户端二进制的校验和
+LICENSE                 客户端的许可证（GNU 通用公共许可证第 2 版）
 ```
 
 每个版本都有一个 git 标签（`v<版本>`）。某架构安装包里的客户端二进制，就是
 `BUILD-INFO.txt` 中列出的那个文件（校验和一致）。
+
+## 源码与许可证
+
+包里的客户端是自由软件，源码发布在
+[tailcoopdev/tailcoop-openwrt-client](https://github.com/tailcoopdev/tailcoop-openwrt-client)：
+版本 `0.1.0` 的源码即其中的标签 `v0.1.0`，包里的客户端二进制就是由这份源码构建的。这里的包
+是用该仓库打包脚本的较早版本制作的；用标签处的脚本重新打包，包的元数据里还会记录许可证与
+维护者。
+
+- `tailcoop`（客户端、守护进程、OpenWrt 集成）：GNU 通用公共许可证第 2 版，许可证原文即本仓库的
+  [`LICENSE`](LICENSE)。
+- `luci-app-tailcoop` 与打包工具：Apache 许可证 2.0（见源码仓库）。
 
 ## 完整性：签名覆盖了什么
 

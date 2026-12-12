@@ -95,10 +95,24 @@ apk/<arch>/             signed index (packages.adb) and the packages of each arc
 opkg/<arch>/            signed index (Packages, Packages.gz, Packages.sig) and the packages
 SHA256SUMS              checksums of every key, index and package
 BUILD-INFO.txt          version, build time, client binary checksum per architecture
+LICENSE                 license of the client (GNU General Public License, version 2)
 ```
 
 Each release of this repository is tagged (`v<version>`). The client binary inside the package of
 an architecture is exactly the file whose checksum `BUILD-INFO.txt` lists.
+
+## Source code and license
+
+The client in these packages is free software. Its source code is published at
+[tailcoopdev/tailcoop-openwrt-client](https://github.com/tailcoopdev/tailcoop-openwrt-client);
+the tag `v0.1.0` there holds the source of version `0.1.0`, which is what the client binary in
+these packages was built from. These packages were assembled with an earlier revision of that
+repository's packaging scripts: a package rebuilt from the tag also records the license and the
+maintainer in its metadata.
+
+- `tailcoop` (client, daemon, OpenWrt integration): GNU General Public License, version 2. The
+  license text is [`LICENSE`](LICENSE) in this repository.
+- `luci-app-tailcoop` and the packaging tools: Apache License 2.0 (see the source repository).
 
 ## Integrity: what the signature covers
 
