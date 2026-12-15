@@ -1,5 +1,5 @@
 Package: luci-app-tailcoop
-Version: 0.1.0-1
+Version: 0.1.1-1
 Depends: luci-base, tailcoop, rpcd-mod-file
 Section: luci
 Architecture: all
@@ -7,33 +7,33 @@ Maintainer: Junjun Zhang <dev@tailcoop.uk>
 Description: LuCI app for the TailCoop VPN client
   Login (email code / account device code / token), connect switch, exit region,
   usage, activation codes, diagnostics and logs.
-Filename: luci-app-tailcoop_0.1.0-1_all.ipk
-SHA256sum: 1335e8eab5b87421022b9f6f7b5708e6c682e871a1f8e9b2a1d8145361a53abb
-Size: 11757
+Filename: luci-app-tailcoop_0.1.1-1_all.ipk
+SHA256sum: 0f90d349a02c468113c3a5984c7b275e39034115632e13a8f19ce4eac93ca585
+Size: 12261
 
 Package: luci-i18n-tailcoop-zh-cn
-Version: 0.1.0-1
+Version: 0.1.1-1
 Depends: libc, luci-app-tailcoop
 Section: luci
 Architecture: all
 Maintainer: Junjun Zhang <dev@tailcoop.uk>
 Description: Translation for luci-app-tailcoop - 简体中文 (Simplified Chinese)
-Filename: luci-i18n-tailcoop-zh-cn_0.1.0-1_all.ipk
-SHA256sum: f904e3816c2be7a1d01793a2e7e484785dd2a65d2136af6c74b48eed3369a6e8
-Size: 3736
+Filename: luci-i18n-tailcoop-zh-cn_0.1.1-1_all.ipk
+SHA256sum: f2198d873be2512526f16cde30778bda3ffd4a7227adf805cf8746f1cdab9452
+Size: 3739
 
 Package: tailcoop
-Version: 0.1.0-1
+Version: 0.1.1-1
 Depends: kmod-tun, ip-full, ca-bundle, dnsmasq
 Provides: tailcoop
 Section: net
 Architecture: mips_24kc
-Installed-Size: 11396
+Installed-Size: 11844
 Maintainer: Junjun Zhang <dev@tailcoop.uk>
 Description: TailCoop VPN client (userspace WireGuard + router integration)
   Static multi-call binary (tunneld / rpc / cli) on wireguard-go with the wgbind
   obfuscation layer; split routes keep LAN direct, dnsmasq upstream follows the tunnel,
   masquerading firewall zone for LAN clients, procd service with unattended reconnect.
-Filename: tailcoop_0.1.0-1_mips_24kc.ipk
-SHA256sum: 7d12dc8946e478561d79742e1df309cdc37cf7a02c027351c940aa1c85e75643
-Size: 4168020
+Filename: tailcoop_0.1.1-1_mips_24kc.ipk
+SHA256sum: a67ea5de962cbea57e4c67afaaee48b3803e42f92d39400bc0bf73ac90a91625
+Size: 4313948
