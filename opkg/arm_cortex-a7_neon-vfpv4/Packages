@@ -1,5 +1,5 @@
 Package: luci-app-tailcoop
-Version: 0.1.5-1
+Version: 0.1.6-1
 Depends: luci-base, tailcoop, rpcd-mod-file
 Section: luci
 Architecture: all
@@ -7,23 +7,23 @@ Maintainer: Junjun Zhang <dev@tailcoop.uk>
 Description: LuCI app for the TailCoop VPN client
   Login (email code / account device code / token), connect switch, exit region,
   usage, activation codes, diagnostics and logs.
-Filename: luci-app-tailcoop_0.1.5-1_all.ipk
-SHA256sum: 5f1a02fd6ccf646ec5af3985012fa2f00b4d53a1b17bbbf7ed6a9bd4be89bbd1
-Size: 12843
+Filename: luci-app-tailcoop_0.1.6-1_all.ipk
+SHA256sum: c5b5d5fc87983d32dc7d64ec4ca35615461f54c4b5b18347507507b2fb910cb7
+Size: 12850
 
 Package: luci-i18n-tailcoop-zh-cn
-Version: 0.1.5-1
+Version: 0.1.6-1
 Depends: libc, luci-app-tailcoop
 Section: luci
 Architecture: all
 Maintainer: Junjun Zhang <dev@tailcoop.uk>
 Description: Translation for luci-app-tailcoop - 简体中文 (Simplified Chinese)
-Filename: luci-i18n-tailcoop-zh-cn_0.1.5-1_all.ipk
-SHA256sum: cd73eb87c4ff9e71886f86cf6fc69570f49d6f75b35a69e998ff64926c11a71b
-Size: 3791
+Filename: luci-i18n-tailcoop-zh-cn_0.1.6-1_all.ipk
+SHA256sum: 47f467fc16bf8c601fa2c89e04529e1f634e0847c5004768fcc98083346b4ebf
+Size: 3790
 
 Package: tailcoop
-Version: 0.1.5-1
+Version: 0.1.6-1
 Depends: kmod-tun, ip-full, ca-bundle, dnsmasq
 Provides: tailcoop
 Section: net
@@ -34,6 +34,6 @@ Description: TailCoop VPN client (userspace WireGuard + router integration)
   Static multi-call binary (tunneld / rpc / cli) on wireguard-go with the wgbind
   obfuscation layer; split routes keep LAN direct, dnsmasq upstream follows the tunnel,
   masquerading firewall zone for LAN clients, procd service with unattended reconnect.
-Filename: tailcoop_0.1.5-1_arm_cortex-a7_neon-vfpv4.ipk
-SHA256sum: b9bfa38afa5cd662d15cfef35e622b13e706f1c3a02e5400a13de227efd3a490
-Size: 4456174
+Filename: tailcoop_0.1.6-1_arm_cortex-a7_neon-vfpv4.ipk
+SHA256sum: 9f23d289f254fa5f889665f37742ca622373660e55e78f09e9cf2cb8640347da
+Size: 4458779
