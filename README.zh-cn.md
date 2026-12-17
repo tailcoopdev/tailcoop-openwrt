@@ -132,22 +132,22 @@ opkg update && opkg install --force-reinstall tailcoop luci-app-tailcoop luci-i1
 留在它下面，默认折叠，写问题报告时用。登录卡上服务条款那一行重新是三个链接（`0.1.2` 里读作连成一
 串的三个地址）。命令行和路由器自带的网页控制台照旧是中文。出口的英文名、服务端报错的英文，要等服务
 端的下一个版本下发；路由器拿到之前，页面显示它内置的已知出口英文名。已经装了 `0.1.2` 的：`apk
-update && apk upgrade`（23.05、24.10：`opkg update && opkg upgrade`）。
+update && apk upgrade`（23.05、24.10：`opkg update && opkg upgrade tailcoop luci-app-tailcoop luci-i18n-tailcoop-zh-cn`）。
 
 `0.1.4`（2026-12-17）修正三处问题，都在没有包管理器、用 `tailcoop install` 安装客户端的那类路由器上
 （ASUSWrt-Merlin 等，客户端的 README 有清单）：那里一条命令可能一直等固件的 `nvram` 而不返回；卸载
 后守护进程可能还在运行；重装同一版本可能又拉起一个守护进程。OpenWrt 上这个包做的事和 `0.1.3` 一样，
 发布它是为了让各个平台都在同一个版本上。已经装了 `0.1.3` 的：`apk update && apk upgrade`
-（23.05、24.10：`opkg update && opkg upgrade`）。
+（23.05、24.10：`opkg update && opkg upgrade tailcoop luci-app-tailcoop luci-i18n-tailcoop-zh-cn`）。
 
 `0.1.5`（2026-12-17）改两处。登录验证码邮件跟随页面语言：英文界面收到英文邮件，其余界面收到中文邮件（命令行和
 路由器自带的网页控制台照旧中文）。原先只叫「美国」的那个出口改为带地点的「美国·波士顿」，它的机器在波士顿。
 服务端同时更新了：此后出口的英文名和服务端报错的英文由服务端自己下发，母鸡账号登录打开的浏览器登录页也按
-浏览器语言显示。已经装了 `0.1.4` 的：`apk update && apk upgrade`（23.05、24.10：`opkg update && opkg upgrade`）。
+浏览器语言显示。已经装了 `0.1.4` 的：`apk update && apk upgrade`（23.05、24.10：`opkg update && opkg upgrade tailcoop luci-app-tailcoop luci-i18n-tailcoop-zh-cn`）。
 
 `0.1.6`（2026-12-17）补齐客户端自己安装的那些系统（梅林、DD-WRT、Padavan、FreshTomato、Keenetic、OPNsense、VyOS）
 上自检的英文：英文页面里自检有两行还是中文（防火墙和 DNS 两项），后台服务没在运行时和未登录时的提示也是。
-OpenWrt 上的包和 `0.1.5` 做的事一样。已经装了 `0.1.5` 的：`apk update && apk upgrade`（23.05、24.10：`opkg update && opkg upgrade`）。
+OpenWrt 上的包和 `0.1.5` 做的事一样。已经装了 `0.1.5` 的：`apk update && apk upgrade`（23.05、24.10：`opkg update && opkg upgrade tailcoop luci-app-tailcoop luci-i18n-tailcoop-zh-cn`）。
 
 这说的是按上面的步骤从软件源安装的实例。用下载下来的包文件安装的实例（`apk add ./文件.apk`）被 apk
 钉在那几个文件上，`upgrade` 不会动它；用上面替换安装的 `apk del … && apk add …` 就换成软件源的版本，

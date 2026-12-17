@@ -155,7 +155,7 @@ links again (in `0.1.2` it read as three addresses run into one text). The comma
 router's own web console are in Chinese, as before. The English names of the exits, and the
 service's own error messages in English, are sent by the next version of the service; until a
 router has them the page shows the English names it has built in for the known exits. With
-`0.1.2` installed: `apk update && apk upgrade` (23.05, 24.10: `opkg update && opkg upgrade`).
+`0.1.2` installed: `apk update && apk upgrade` (23.05, 24.10: `opkg update && opkg upgrade tailcoop luci-app-tailcoop luci-i18n-tailcoop-zh-cn`).
 
 Version `0.1.4` (2026-12-17) corrects three faults on the routers that have no package manager
 and install the client with `tailcoop install` instead (ASUSWrt-Merlin and the like; the client's
@@ -163,7 +163,7 @@ README lists them): there a command could wait forever for the firmware's `nvram
 could leave the daemon running, and installing the same version again could start a second daemon.
 On OpenWrt the package does what `0.1.3` did; it is published so that every platform is on the
 same version. With `0.1.3` installed: `apk update && apk upgrade` (23.05, 24.10: `opkg update
-&& opkg upgrade`).
+&& opkg upgrade tailcoop luci-app-tailcoop luci-i18n-tailcoop-zh-cn`).
 
 Version `0.1.5` (2026-12-17) makes two things right. The e-mail with the sign-in code follows the
 language of the page that asked for it: a router page in English gets the e-mail in English, any
@@ -172,14 +172,14 @@ the exit that was named only "US" is named after its city now, "US · Boston", b
 in Boston. The service was updated at the same time: since then it sends the English error messages
 and the English names of the exits itself, and the browser sign-in page of the account device code
 is in the language of the browser. With `0.1.4` installed: `apk update && apk upgrade` (23.05,
-24.10: `opkg update && opkg upgrade`).
+24.10: `opkg update && opkg upgrade tailcoop luci-app-tailcoop luci-i18n-tailcoop-zh-cn`).
 
 Version `0.1.6` (2026-12-17) finishes the English of the self-test on the systems the client
 installs itself on (ASUSWrt-Merlin, DD-WRT, Padavan, FreshTomato, Keenetic, OPNsense, VyOS): with
 a page in English two of its lines were still Chinese there - the firewall and the DNS check - and
 so were the hints it shows while the daemon is down and before the sign-in. On OpenWrt the package
 does what `0.1.5` did. With `0.1.5` installed: `apk update && apk upgrade` (23.05, 24.10: `opkg
-update && opkg upgrade`).
+update && opkg upgrade tailcoop luci-app-tailcoop luci-i18n-tailcoop-zh-cn`).
 
 That is for an installation made from the repository, as the steps above do it. An installation
 made from downloaded package files (`apk add ./file.apk`) is pinned by apk to those files, and
