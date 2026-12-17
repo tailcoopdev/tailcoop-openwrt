@@ -197,6 +197,11 @@ the previous release, whose packages are no longer at this address - `del` has r
 packages, `add` cannot fetch the ones it read, and the client is missing until `apk update` and
 the `apk add` are run again (seen on a router on 2026-12-16, the day 0.1.3 replaced 0.1.2).
 
+On 23.05 and 24.10 the line begins with `opkg update`, which also asks the official feeds for
+their lists. One of them that does not download just then makes `opkg update` end with
+`Collected errors`, and the line stops there (`&&`), before `upgrade`: run it again - the next
+update fetches what failed (seen in the stock images while checking release 0.1.6).
+
 That opkg `install --force-reinstall` removes the installed packages before it downloads the new
 ones. When the line to GitHub is cut off in between, the old ones are gone and the new ones are
 not in; `/etc/tailcoop` is not affected. Run the command again once the line is back.
